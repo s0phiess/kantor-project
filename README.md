@@ -2,14 +2,15 @@
 
 Projekt zaliczeniowy:
 - Backend (Node.js)
-- Aplikacja mobilna (Expo / React Native)
-- SQLite (lokalna baza danych)
+- Aplikacja mobilna: Flutter
+- Baza danych: SQLite (lokalnie) / JSON (backend)
+
 
 ## Uruchomienie
 ### Backend
 cd backend
-npm start
+node index.js
 
 ### Mobile
 cd kantor_mobile
-npx expo start
+flutter run                         
