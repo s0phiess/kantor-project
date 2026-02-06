@@ -12,5 +12,6 @@ cd backend
 node index.js
 
 ### Mobile
+
 cd kantor_mobile
 flutter run                         
